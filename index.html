@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamad Adli Ramadhan</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#home" class="logo">ADLI<span>.</span></a>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="section active">
+        <div class="home-content">
+
+            <div class="home-text">
+                <p class="quote">
+                    “Study electricity until you know that the light doesn't turn on, but flashes.”
+                </p>
+
+                <p class="subtitle">Students • Electrical Engineering</p>
+
+                <h1>Mohamad Adli Ramadhan</h1>
+
+                <p>
+                    Welcome to my personal portfolio website.
+                    Explore my skills, interests, and achievements.
+                </p>
+
+                <button class="main-button"
+                onclick="showSection('tech')">
+                    Lihat Skill
+                </button>
+            </div>
+
+            <div class="profile-frame">
+                <img src="foto.jpg"
+                     alt="Foto profil"
+                     class="zoom-image">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="section">
+        <div class="section-content">
+            <p class="section-label">INTRODUCTION</p>
+            <h2>About <span>Me</span></h2>
+
+            <p>
+                I'm Adli, a student with an interest in electronics,
+                technology, and creative digital work. I enjoy learning,
+                exploring new skills, and understanding how things work.
+            </p>
+        </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section id="tech" class="section">
+        <div class="section-content">
+            <p class="section-label">WHAT I CAN DO</p>
+            <h2>Tech <span>Stack</span></h2>
+
+            <div class="tech-grid">
+
+                <div class="tech-card">
+                    <i class="fa-solid fa-camera"></i>
+                    <span>Fotografi</span>
+                </div>
+
+                <div class="tech-card">
+                    <i class="fa-solid fa-video"></i>
+                    <span>Videografi</span>
+                </div>
+
+                <div class="tech-card">
+    <div class="tech-icons">
+        <i class="fa-brands fa-html5"></i>
+        <i class="fa-brands fa-css3-alt"></i>
+    </div>
+    <span>HTML dan CSS</span>
+</div>
+
+                <div class="tech-card">
+                    <i class="fa-solid fa-pen-ruler"></i>
+                    <span>Desain dan Editing Foto</span>
+                </div>
+
+                <div class="tech-card">
+                    <i class="fa-solid fa-computer"></i>
+                    <span>IT Support</span>
+                </div>
+
+                <div class="tech-card">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Cyber Security</span>
+                </div>
+
+                <div class="tech-card">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>Teknik Kelistrikan</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- RECOGNITION -->
+    <section id="recognition" class="section">
+        <div class="section-content">
+            <p class="section-label">MY ACHIEVEMENTS</p>
+            <h2>Recognition</h2>
+
+            <div class="certificate-grid">
+
+                <div class="certificate-slot">
+                    <img src="Sertifikat1.jpg"
+                         alt="Sertifikat 1"
+                         class="zoom-image">
+                </div>
+
+                <div class="certificate-slot">
+                    <img src="Sertifikat2.jpg"
+                         alt="Sertifikat 2"
+                         class="zoom-image">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <div class="section-content">
+            <p class="section-label">GET IN TOUCH</p>
+            <h2>Contact <span>Me</span></h2>
+
+            <div class="contact-list">
+
+                <a href="https://instagram.com/adlirmdh"
+                   target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                    Instagram — @adlirmdh
+                </a>
+
+                <a href="https://tiktok.com/@adlirmdh"
+                   target="_blank">
+                    <i class="fa-brands fa-tiktok"></i>
+                    TikTok — @adlirmdh
+                </a>
+
+                <a href="https://wa.me/6285691633650"
+                   target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    WhatsApp
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav class="bottom-nav">
+
+        <button class="nav-item active"
+                data-target="home">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </button>
+
+        <button class="nav-item"
+                data-target="about">
+            <i class="fa-solid fa-user"></i>
+            <span>About Me</span>
+        </button>
+
+        <button class="nav-item"
+                data-target="tech">
+            <i class="fa-solid fa-laptop-code"></i>
+            <span>Tech Stack</span>
+        </button>
+
+        <button class="nav-item"
+                data-target="recognition">
+            <i class="fa-solid fa-award"></i>
+            <span>Recognition</span>
+        </button>
+
+        <button class="nav-item"
+                data-target="contact">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contact</span>
+        </button>
+
+    </nav>
+
+    <!-- IMAGE VIEWER -->
+    <div class="image-viewer" id="imageViewer">
+        <button class="close-viewer" id="closeViewer">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <img src="" id="viewerImage" alt="Image preview">
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        const sections = document.querySelectorAll('.section');
+        const navItems = document.querySelectorAll('.nav-item');
+
+        function showSection(sectionId) {
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            navItems.forEach(item => {
+                item.classList.remove('active');
+            });
+
+            const target = document.getElementById(sectionId);
+
+            if (target) {
+                target.classList.add('active');
+            }
+
+            const activeNav = document.querySelector(
+                `.nav-item[data-target="${sectionId}"]`
+            );
+
+            if (activeNav) {
+                activeNav.classList.add('active');
+            }
+
+            history.replaceState(null, '', '#' + sectionId);
+        }
+
+        navItems.forEach(item => {
+            item.addEventListener('click', () => {
+                showSection(item.dataset.target);
+            });
+        });
+
+        // IMAGE ZOOM
+        const imageViewer = document.getElementById('imageViewer');
+        const viewerImage = document.getElementById('viewerImage');
+        const closeViewer = document.getElementById('closeViewer');
+
+        document.querySelectorAll('.zoom-image').forEach(img => {
+            img.addEventListener('click', () => {
+                viewerImage.src = img.src;
+                imageViewer.classList.add('show');
+            });
+        });
+
+        closeViewer.addEventListener('click', () => {
+            imageViewer.classList.remove('show');
+        });
+
+        imageViewer.addEventListener('click', event => {
+            if (event.target === imageViewer) {
+                imageViewer.classList.remove('show');
+            }
+        });
+
+        // OPEN SECTION FROM URL
+        const initialSection = location.hash.replace('#', '');
+
+        if (initialSection && document.getElementById(initialSection)) {
+            showSection(initialSection);
+        }
+    </script>
+
+</body>
+</html>
+
